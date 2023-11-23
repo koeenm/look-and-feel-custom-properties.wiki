@@ -40,3 +40,5 @@ daarnaast heb ik ook een paar notities gemaakt in mijn css, met dingen die ik ui
 ```
 
 De /* begin/einde notities */ zorgen dat ik een betere en vooral duidelijkere css structuur heb in mijn document. Hierdoor weet ik waar bepaalde stukken in mijn css starten en eindigen. Voor de rest zorg ik er altijd voor dat mijn css op chronologische wijze met mijn html document mee gaat. Zodat ik nooit ver hoef te zoeken waar mijn css stukken staan als ik mijn html ernaast heb staan. Dit scheelt me veel tijd, dit kan je nog eens versnellen door notities te schrijven in je css waarin je beschrijft waar je stukken beginnen en eindigen.
+
+daarnaast zorg ik dat de algemene stukken die ik door mijn hele site hetzelfde wil hebben bovenaan staan, dus bijvoorbeeld de standaard padding en margin waarden zet ik op 0 in '*'. En ik heb bovenin ook een :root staan die ik gebruik voor het kleurenthema.
