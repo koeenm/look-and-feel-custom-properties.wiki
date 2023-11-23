@@ -18,3 +18,24 @@ Ik was als eerst begonnen met de custom properties in de bijbehorende attribuut 
     --quartaireColor: #DFE4E5
 }
 ```
+
+daarnaast heb ik ook een paar notities gemaakt in mijn css, met dingen die ik uittest, of heb getest, of gewoon voor overzicht:
+
+``` CSS
+    --cardWidth: 25vw; /* als ik deze property gebruik in een andere div of iets dergelijks, werkt deze property dan nog ? */
+    /* nee het werkt niet in een andere div */
+    width: var(--cardWidth);
+```
+
+``` CSS
+/* begin kaartjes section */
+
+.cards {
+
+``` CSS
+/* ik heb hier de "--spread" aangepast wanneer je over het kaartje hovered, terwijl ik de box-shadow alleen op de originele plek heb laten staan */
+
+/* einde kaartjes section */
+```
+
+De /* begin/einde notities */ zorgen dat ik een betere en vooral duidelijkere css structuur heb in mijn document. Hierdoor weet ik waar bepaalde stukken in mijn css starten en eindigen. Voor de rest zorg ik er altijd voor dat mijn css op chronologische wijze met mijn html document mee gaat. Zodat ik nooit ver hoef te zoeken waar mijn css stukken staan als ik mijn html ernaast heb staan. Dit scheelt me veel tijd, dit kan je nog eens versnellen door notities te schrijven in je css waarin je beschrijft waar je stukken beginnen en eindigen.
