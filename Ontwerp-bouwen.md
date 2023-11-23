@@ -42,3 +42,17 @@ daarnaast heb ik ook een paar notities gemaakt in mijn css, met dingen die ik ui
 De /* begin/einde notities */ zorgen dat ik een betere en vooral duidelijkere css structuur heb in mijn document. Hierdoor weet ik waar bepaalde stukken in mijn css starten en eindigen. Voor de rest zorg ik er altijd voor dat mijn css op chronologische wijze met mijn html document mee gaat. Zodat ik nooit ver hoef te zoeken waar mijn css stukken staan als ik mijn html ernaast heb staan. Dit scheelt me veel tijd, dit kan je nog eens versnellen door notities te schrijven in je css waarin je beschrijft waar je stukken beginnen en eindigen.
 
 daarnaast zorg ik dat de algemene stukken die ik door mijn hele site hetzelfde wil hebben bovenaan staan, dus bijvoorbeeld de standaard padding en margin waarden zet ik op 0 in '*'. En ik heb bovenin ook een :root staan die ik gebruik voor het kleurenthema.
+
+``` CSS
+.maincardshadow {
+    --schaduw: 0px;
+    box-shadow: 0 0 var(--schaduw) 0 black;
+}
+
+.maincardshadow:hover {
+    --schaduw: 20px;
+    --transitiontime: 200ms;
+    transition-duration: var(--transitiontime);
+}
+```
+in dit bovenstaande stukje css is te zien dat ik een custom property aanpas op basis van de staat van het element, terwijl de custom property al in een ander stukje staat. ik heb een custom property gemaakt voor een stukje in de eigenschap van de box-shadow. Standaard staat deze property op '0px', maar wanneer je over dit element hovered veranderd de property naar '20px' waardoor de schaduw beter zichtbaar word. Dit stukje property is maar 1 stukje van in de eigenschap van de box-shadow.
