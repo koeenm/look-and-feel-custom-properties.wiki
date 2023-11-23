@@ -31,6 +31,7 @@ daarnaast heb ik ook een paar notities gemaakt in mijn css, met dingen die ik ui
 /* begin kaartjes section */
 
 .cards {
+```
 
 ``` CSS
 /* ik heb hier de "--spread" aangepast wanneer je over het kaartje hovered, terwijl ik de box-shadow alleen op de originele plek heb laten staan */
